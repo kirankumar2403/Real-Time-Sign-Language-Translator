@@ -1,0 +1,16 @@
+bad
+good
+hello
+help
+how
+love
+name
+no
+please
+sorry
+stop
+thanks
+what
+where
+who
+yes
